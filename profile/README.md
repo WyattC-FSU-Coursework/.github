@@ -17,17 +17,18 @@ A Java web application on Apache Tomcat that grew from a "Hello World" servlet i
 ### [LIS4381 · Mobile Web Application Development](https://github.com/WyattC-FSU-Coursework/lis4381)
 Native **Android** apps alongside a **PHP** web portfolio that ties the course together.
 - Android apps: a recipe app, a ticket value calculator, and a business card app, with multiple activities linked by Intents
-- A pet store database with jQuery and regex validation on the client, PHP validation on the server, **PDO prepared statements**, and a DataTables view of live MySQL data
+- A pet store web app with full create, read, update and delete on MySQL: regex validation on the server, **PDO prepared statements**, delete confirmation, and a DataTables view of live data
+- An RSS feed page that pulls live headlines with PHP's SimpleXML
 - A Bootstrap portfolio site linking every assignment
 
 `Java` `Android Studio` `PHP` `MySQL` `Bootstrap` `jQuery`
 
-### [LIS4369 · Extensive Enterprise Solutions](https://github.com/WyattC-FSU-Coursework/lis4369)
+### [LIS4369 · Extensible Enterprise Solutions](https://github.com/WyattC-FSU-Coursework/lis4369)
 Data analysis in **Python** and **R**, working with real data sets.
 - Cleaning patient data and converting it between CSV, ZIP, and Excel, with error checking
 - Statistical analysis of Titanic passenger data with pandas (mean, median, mode, standard deviation, variance)
 - Pulling market and economic data from **FRED** and **yfinance**, and charting it interactively with **Plotly**
-- Data cleaning and visualization in R (boxplots, scatter plots)
+- An R analysis report on the Motor Trend (mtcars) data set: 20 numbered requirements written to a text file, with plots
 
 `Python` `pandas` `Jupyter` `Plotly` `conda` `R` `RStudio`
 
